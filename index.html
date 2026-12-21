@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geode Anemometer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-container">
+        <header>
+            <h1>GEODE ANEMOMETER</h1>
+            <p>Crystal Wind Resource Management</p>
+        </header>
+
+        <section class="game-info">
+            <div>LEVEL: <span id="levelDisplay">1</span></div>
+            <div>SUPPLY: <span id="supplyDisplay">100</span>%</div>
+            <div>TIME: <span id="timeDisplay">90</span>s</div>
+        </section>
+
+        <canvas id="gameCanvas" width="960" height="600"></canvas>
+
+        <section class="controls">
+            <p><b>Controls:</b> Click a rotor to select it | A / D or ← / → to adjust angle | Space to balance supply | R to restart</p>
+        </section>
+
+        <section class="instructions">
+            <h3>Mission</h3>
+            <p>Equalize the wind-speed gauges on both towers and balance supply between the two output chutes. Avoid resonant crystal shards in Level 2.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
