@@ -92,3 +92,31 @@ button{border:1px solid rgba(112,240,226,.62);border-radius:6px;background:linea
 button:hover{box-shadow:0 0 20px rgba(112,240,226,.2);transform:translateY(-1px)}
 button:focus-visible,canvas:focus-visible{outline:2px solid var(--crystal-pink);outline-offset:3px}
 @media(max-width:600px){.game-container{width:100%;padding:12px}.game-info{flex-wrap:wrap;gap:10px}}
+
+
+/* Crystal control deck: layered cards, luminous separators and clear key legends */
+.controls {
+  margin-top: 12px;
+  border: 1px solid rgba(185,154,255,.3);
+  border-radius: 8px;
+  line-height:1.8;
+}
+.controls b { color: var(--crystal-cyan); letter-spacing:.06em; }
+.instructions {
+  border: 1px solid rgba(112,240,226,.18);
+  text-align:left;
+  box-shadow: inset 3px 0 rgba(112,240,226,.42),0 8px 24px rgba(0,0,0,.16);
+}
+.instructions p { line-height:1.75; }
+.game-info > div {
+  padding: 4px 12px;
+  border-right:1px solid rgba(185,154,255,.2);
+}
+.game-info > div:last-child { border-right:0; }
+#levelDisplay,#supplyDisplay,#timeDisplay {
+  color:var(--crystal-cyan);
+  text-shadow:0 0 12px rgba(112,240,226,.25);
+  font-variant-numeric:tabular-nums;
+}
+@media(max-width:600px){.game-info > div{border-right:0;padding:4px 8px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
