@@ -75,3 +75,20 @@ canvas {
     color: #d6aaff;
     margin-bottom: 8px;
 }
+
+
+/* Neon coastal-night crystal observatory visual refresh */
+:root{color-scheme:dark;--crystal-pink:#ff83bd;--crystal-cyan:#70f0e2}
+body{background:radial-gradient(ellipse at 12% 15%,rgba(255,131,189,.17),transparent 35%),radial-gradient(ellipse at 88% 80%,rgba(77,210,224,.14),transparent 38%),linear-gradient(145deg,#0c1024,#17112e 55%,#0b1d2b)}
+.game-container{position:relative;isolation:isolate;padding:clamp(14px,3vw,28px);border:1px solid rgba(185,154,255,.42);border-radius:14px;background:linear-gradient(145deg,rgba(25,20,49,.78),rgba(10,22,39,.78));box-shadow:0 24px 75px rgba(0,0,0,.5),0 0 45px rgba(155,80,255,.12),inset 0 1px rgba(255,255,255,.08)}
+.game-container:before{content:"";position:absolute;z-index:-1;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(120deg,rgba(255,131,189,.8),transparent 35%,rgba(112,240,226,.75));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+header h1{color:var(--crystal-pink);text-shadow:0 0 12px rgba(255,131,189,.42),0 0 30px rgba(155,80,255,.22)}
+header p{color:#a8bddb;letter-spacing:1.5px}
+.game-info,.controls,.instructions{border-color:rgba(185,154,255,.42);background:linear-gradient(120deg,rgba(43,31,70,.94),rgba(19,38,58,.94));box-shadow:inset 0 1px rgba(255,255,255,.05)}
+.game-info{border-radius:9px 9px 0 0;color:#e8dfff;text-shadow:0 0 10px rgba(185,154,255,.18)}
+canvas{border-color:rgba(112,240,226,.62);border-radius:0 0 7px 7px;box-shadow:0 12px 32px rgba(0,0,0,.32),0 0 22px rgba(112,240,226,.09)}
+.instructions{border-radius:8px;line-height:1.65}.instructions h3{color:var(--crystal-cyan);text-shadow:0 0 12px rgba(112,240,226,.22)}
+button{border:1px solid rgba(112,240,226,.62);border-radius:6px;background:linear-gradient(135deg,#3b326e,#174e61);color:#f2ffff;padding:9px 15px;font:inherit;cursor:pointer;transition:.18s ease}
+button:hover{box-shadow:0 0 20px rgba(112,240,226,.2);transform:translateY(-1px)}
+button:focus-visible,canvas:focus-visible{outline:2px solid var(--crystal-pink);outline-offset:3px}
+@media(max-width:600px){.game-container{width:100%;padding:12px}.game-info{flex-wrap:wrap;gap:10px}}
