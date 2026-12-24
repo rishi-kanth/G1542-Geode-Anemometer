@@ -188,3 +188,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 17. Smooth panel transitions */
 .game-info,.controls,.instructions{transition:border-color .2s ease,box-shadow .2s ease}
+
+
+/* 18. Add active button feedback */
+button:active{transform:translateY(1px);filter:brightness(1.12)}
