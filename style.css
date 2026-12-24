@@ -152,3 +152,7 @@ header p{font-size:.92rem;font-weight:500;letter-spacing:.16em;text-transform:up
 
 /* 8. Add subtle canvas inset framing */
 canvas{outline:1px solid rgba(255,255,255,.08);outline-offset:-5px}
+
+
+/* 9. Tune canvas backdrop */
+canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
