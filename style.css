@@ -156,3 +156,7 @@ canvas{outline:1px solid rgba(255,255,255,.08);outline-offset:-5px}
 
 /* 9. Tune canvas backdrop */
 canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
+
+
+/* 10. Clarify control instruction typography */
+.controls{font-size:clamp(.76rem,1.5vw,.88rem);letter-spacing:.015em}
