@@ -168,3 +168,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 12. Improve mission card readability */
 .instructions{font-size:.94rem;letter-spacing:.01em;padding:clamp(14px,2vw,20px)}
+
+
+/* 13. Accent mission card heading */
+.instructions h3{font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase}
