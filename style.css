@@ -160,3 +160,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 10. Clarify control instruction typography */
 .controls{font-size:clamp(.76rem,1.5vw,.88rem);letter-spacing:.015em}
+
+
+/* 11. Highlight keyboard key names */
+.controls kbd{padding:2px 6px;border:1px solid #786b9d;border-radius:4px;background:#17152b;color:#b9fff4}
