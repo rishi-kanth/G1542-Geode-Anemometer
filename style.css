@@ -148,3 +148,7 @@ header p{font-size:.92rem;font-weight:500;letter-spacing:.16em;text-transform:up
 
 /* 7. Improve status value emphasis */
 .game-info span{font-size:1.12em;font-weight:800;color:#9ff8eb}
+
+
+/* 8. Add subtle canvas inset framing */
+canvas{outline:1px solid rgba(255,255,255,.08);outline-offset:-5px}
