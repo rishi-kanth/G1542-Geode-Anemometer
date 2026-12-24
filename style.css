@@ -176,3 +176,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 14. Add responsive status layout */
 @media(max-width:520px){.game-info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));font-size:.78rem}.game-info>div{padding:6px 2px}}
+
+
+/* 15. Tighten narrow-screen title spacing */
+@media(max-width:520px){header h1{letter-spacing:.07em}.game-container{padding:10px}}
