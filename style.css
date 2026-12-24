@@ -184,3 +184,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 16. Add hover feedback to status cells */
 .game-info>div{border-radius:6px;transition:background .2s ease}.game-info>div:hover{background:rgba(112,240,226,.08)}
+
+
+/* 17. Smooth panel transitions */
+.game-info,.controls,.instructions{transition:border-color .2s ease,box-shadow .2s ease}
