@@ -172,3 +172,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 13. Accent mission card heading */
 .instructions h3{font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase}
+
+
+/* 14. Add responsive status layout */
+@media(max-width:520px){.game-info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));font-size:.78rem}.game-info>div{padding:6px 2px}}
