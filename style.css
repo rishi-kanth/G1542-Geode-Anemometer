@@ -132,3 +132,7 @@ header h1{font-family:'Arial Black',Impact,sans-serif;font-size:clamp(1.65rem,4v
 
 /* 3. Refine page atmosphere */
 body{background-color:#080d1c;background-image:radial-gradient(circle at 50% 0%,rgba(115,92,190,.22),transparent 42%)}
+
+
+/* 4. Improve container spacing */
+.game-container{padding:clamp(18px,3.2vw,34px);gap:16px}
