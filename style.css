@@ -192,3 +192,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 18. Add active button feedback */
 button:active{transform:translateY(1px);filter:brightness(1.12)}
+
+
+/* 19. Respect high contrast preferences */
+@media(prefers-contrast:more){.game-info,.controls,.instructions,canvas{border-width:2px;border-color:#d7c7ff}}
