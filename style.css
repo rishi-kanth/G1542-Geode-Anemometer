@@ -120,3 +120,7 @@ button:focus-visible,canvas:focus-visible{outline:2px solid var(--crystal-pink);
 }
 @media(max-width:600px){.game-info > div{border-right:0;padding:4px 8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* 1. Use a modern geometric type stack */
+body{font-family:'Trebuchet MS',system-ui,sans-serif;letter-spacing:.01em}
