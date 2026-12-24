@@ -180,3 +180,7 @@ canvas{background:radial-gradient(ellipse at 50% 35%,#282044 0%,#151329 72%)}
 
 /* 15. Tighten narrow-screen title spacing */
 @media(max-width:520px){header h1{letter-spacing:.07em}.game-container{padding:10px}}
+
+
+/* 16. Add hover feedback to status cells */
+.game-info>div{border-radius:6px;transition:background .2s ease}.game-info>div:hover{background:rgba(112,240,226,.08)}
