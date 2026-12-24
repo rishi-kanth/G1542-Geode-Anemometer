@@ -196,3 +196,7 @@ button:active{transform:translateY(1px);filter:brightness(1.12)}
 
 /* 19. Respect high contrast preferences */
 @media(prefers-contrast:more){.game-info,.controls,.instructions,canvas{border-width:2px;border-color:#d7c7ff}}
+
+
+/* 20. Add clean print fallback */
+@media print{body{background:#fff;color:#111;display:block}.game-container{max-width:none;box-shadow:none;border:0}canvas{max-width:100%;break-inside:avoid}}
